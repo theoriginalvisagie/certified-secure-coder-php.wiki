@@ -43,5 +43,19 @@ c-->|Yes| d["Change ID value to 33 and 1=2"]
 c--> |No| e["Try Alternative Techniques"]
 d-->|Yes| f["Does the page load normally?"]
 f--> |Yes| g["Might be vulnerable"]
-f-->|No| h["Might not be vulnarable"]
+f-->|No| h["Might not be vulnerable"]
+```
+
+## Exploitation:
+
+```mermaid
+graph TD;
+
+start-->markdown["url: example.com/info?id=33"]
+markdown-->markdown2["Change ID value to 33 and substring(version(),1,1)=4"]
+markdown2-->c["Does the page load normally?"]
+c-->|Yes| d["DB Version is 4.x"]
+c--> |No| e["Change ID value to 33 and substring(version(),1,1)=5"]
+e--> f["Does the page load normally?"]
+f--> |Yes| g["DB Version is 5.x"]
 ```
