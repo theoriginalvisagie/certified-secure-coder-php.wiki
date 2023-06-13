@@ -164,3 +164,7 @@ c-->d["Does the page load slower then normal?"]
 d-->|Yes| e["Might be vulnerable"]
 d--> |No| f["Try other techniques"]
 ```
+
+## MySQL Functions to Use:
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/f55578c3-616d-408f-a9ea-5260c53306fa)
