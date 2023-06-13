@@ -11,7 +11,7 @@ Below is an example of a url that get's user info
 192.168.56.1/btslab/vulnerability/sqli/UserInfo/php?id=1
 ```
 
-What happens when we add an apostrphe after the *ID* value?
+What happens when we add an apostrophe after the *ID* value?
 ```
 192.168.56.1/btslab/vulnerability/sqli/UserInfo/php?id=1'
 ```
@@ -188,3 +188,52 @@ f-->|Yes| g["The DB version is 4.x"]
 ```
 
 ![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/52ca3164-d246-4f03-b7f1-cf73b4d2fe00)
+
+# Union Exploitation:
+
+With the help of `UNION` operator and the `ORDER BY` clause, we are able to dump the entire database from the web application. 
+
+We use `UNION` to combine multiple select statements into a single result set. 
+
+Some rules that need to be followed:
+- The number of columns should be the same in all `SELECT` statements.
+- The columns should have the same data types.
+
+ex:
+```sql
+SELECT id, name FROM users UNION SELECT id, name FROM moderators
+```
+
+## Information Schema:
+
+The schema stores all the information related to the database. It also stores the information of all other databases on the same server.
+
+<img width="808" alt="Screenshot 2023-06-13 at 20 24 43" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/a4f120e3-5078-415a-8e7d-66dc057b1156">
+
+```sql
+SELECT * FROM information_schema.tables
+```
+
+<img width="808" alt="Screenshot 2023-06-13 at 20 26 06" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/fe30e40d-5b23-4f66-827f-0d47cc359fd0">
+
+```sql
+SELECT column_name FROM information_schema.columns WHERE table_name='users'
+```
+
+## Exploitation:
+
+- `UNION` only works if the number of columns are equal
+- We need to find the number of columns that are currently selected
+- We can use `ORDER BY` to achieve this
+
+```mermaid
+graph TD;
+
+start-->a["url: example.com/info?id=2"]
+a-->b["X=1"]
+b-->c["Change ID value to 2 ORDER BY X"]
+c-->d["Unknown column error message?"]
+d-->|Yes| e["Number of columns is X-1"]
+d--> |No| f["X=X+1"]
+f-->c
+```
