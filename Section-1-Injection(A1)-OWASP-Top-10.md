@@ -168,3 +168,21 @@ d--> |No| f["Try other techniques"]
 ## MySQL Functions to Use:
 
 ![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/f55578c3-616d-408f-a9ea-5260c53306fa)
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/0f5448a0-b964-43a5-a9cf-1a1d334145ba)
+
+## Exploitation:
+
+Just like **Boolean based SQL Injection**, we are going to ask the database a series of true or false questions, however, the difference will be identified based on the response time.
+
+```mermaid
+graph TD;
+
+start-->a["url: example.com/info?id=1"]
+a-->b["Change ID value to 1-IF(MID(version(,1,1)='5'),sleep(10),0)"]
+b-->c["Does the page load slower then normal?"]
+c-->|Yes| d["DB Version is 5.x"]
+c-->|No| e["Change ID value to 1-IF(MID(version(,1,1)='4', BENCHMARK(10000000, ENCODE('CSPF','CSPF')),0)"]
+e-->f["Does the page load slower then normal?"]
+f-->|Yes| g["The DB version is 4.x"]
+```
