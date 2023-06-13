@@ -59,3 +59,17 @@ c--> |No| e["Change ID value to 33 and substring(version(),1,1)=5"]
 e--> f["Does the page load normally?"]
 f--> |Yes| g["DB Version is 5.x"]
 ```
+
+## Determining The Length of DB Name:
+
+```mermaid
+graph TD;
+
+start-->markdown["url: example.com/info?id=33"]
+markdown-->markdown2["X=1"]
+markdown2-->c["Change ID value to 33 and character_length(database())=X"]
+c-->d["Unknown column error?"]
+d-->|Yes| e["Length of DB name is X"]
+d--> |No| f["x=x+1"]
+f--> c
+```
