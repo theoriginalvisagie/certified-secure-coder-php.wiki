@@ -75,3 +75,15 @@ f--> c
 ```
 
 ![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/a0e97426-ba32-4787-929c-bac9369f69a9)
+
+## Determining Characters in BD Name:
+
+By inserting `and substring(database(),1,1)='a'` into the url after the parameter, if the page loads normally we can assume that the first char in the DB name is "a". To determine the next character we simply change the `,1,1)='a'` to `,2,1)='a'` and so on and so forth. 
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4fc04924-232c-46a9-b1a4-c58070fefc70)
+
+From all the previous injection attacks we can determine the following:
+- The length of the DB name
+- Each subsequent character in the DB name
+
+By utilizing this way we can gather information from the DB server and a successful exploitation allows an attacker to dump an entire DB.
