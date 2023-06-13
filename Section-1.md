@@ -73,3 +73,5 @@ d-->|Yes| e["Length of DB name is X"]
 d--> |No| f["x=x+1"]
 f--> c
 ```
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/a0e97426-ba32-4787-929c-bac9369f69a9)
