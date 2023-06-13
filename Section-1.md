@@ -87,3 +87,20 @@ From all the previous injection attacks we can determine the following:
 - Each subsequent character in the DB name
 
 By utilizing this way we can gather information from the DB server and a successful exploitation allows an attacker to dump an entire DB.
+
+# SQL Injection:
+
+SQL injection is one of the most dangerous vulnerabilities in which user supplied data is being directly passed to SQL queries without any validation. It enable attackers to execute arbitrary SQL queries. One can also bypass login with this method.
+
+The below is a basic layout of how web applications work: 
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/75762367-9c39-4cbd-8b10-f213cd9dc9bf)
+
+In simple terms:
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/427dd265-69f9-4f46-baff-f012a040331a)
+
+Flow of information:
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/5e8170ca-1481-442b-91c4-1b8f0ecc8b83)
+
+
+
