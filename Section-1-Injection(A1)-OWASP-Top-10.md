@@ -237,3 +237,19 @@ d-->|Yes| e["Number of columns is X-1"]
 d--> |No| f["X=X+1"]
 f-->c
 ```
+
+<img width="808" alt="Screenshot 2023-06-13 at 20 33 14" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/b26d3fc9-3702-493c-9b65-78b3ba19942b">
+
+<img width="808" alt="Screenshot 2023-06-13 at 20 34 40" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/b990c963-6213-4a69-9333-544145d4bb99">
+
+<img width="808" alt="Screenshot 2023-06-13 at 20 34 59" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/67804b7a-4e97-4932-a228-1eed24cceeca">
+
+<img width="808" alt="Screenshot 2023-06-13 at 20 35 16" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/5b477f6c-5815-4a46-ba23-2b2e3843d4a6">
+
+<img width="808" alt="Screenshot 2023-06-13 at 20 35 24" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/599bb485-efda-4037-9008-94663118d3c0">
+
+<img width="825" alt="Screenshot 2023-06-13 at 20 35 40" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/f4cb3a11-323e-4b07-ae3d-7ad2764bf5c6">
+
+<img width="847" alt="Screenshot 2023-06-13 at 20 36 05" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/5376085c-f2ba-4b19-ad4a-992560c3a01a">
+
+<img width="847" alt="Screenshot 2023-06-13 at 20 36 28" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4ab1c0bd-29b1-4394-8b3c-f7420a8ad6ff">
