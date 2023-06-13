@@ -253,3 +253,25 @@ f-->c
 <img width="847" alt="Screenshot 2023-06-13 at 20 36 05" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/5376085c-f2ba-4b19-ad4a-992560c3a01a">
 
 <img width="847" alt="Screenshot 2023-06-13 at 20 36 28" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4ab1c0bd-29b1-4394-8b3c-f7420a8ad6ff">
+
+# Preventing SQL Injection:
+
+We can prevent SQL injections by doing the following:
+- Do input validation
+- Use prepared statements
+- Least Privilege
+
+## Input Validation:
+
+We need to make sure:
+- All input is validated and sanitised
+- Check that for any given input it has a expected data type i.e. `is_numeric()`
+- If the input is an integer, use `intval` to convert to a number
+- If the DB does not support parameterised input, we can use `mysqli_real_escape_string().
+
+## Prepared Statements:
+Prepared statements are the most recommended defence against SQL injection.
+
+We separate the SQL logic and the Data:
+- **Prepare**: The DB server passes the given query and allocates space for the parameters.
+- **Binding** Once the statement is prepared we can pass the parameters. What ever is passed into the parameters is considered as data **ONLY** and prevents injections.
