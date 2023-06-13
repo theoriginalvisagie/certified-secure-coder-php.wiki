@@ -121,3 +121,30 @@ if(mysql_num_rows($result) == 1){
 What happens if we enter a username with the apostrophe character:
 
 ![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/43458c51-b9bd-41d8-895c-620ee9f581a2)
+
+If we have a look at what the SQL statement would look like in the DB:
+```sql
+SELECT * FROM users WHERE username='david'' AND password = 'pass';
+```
+
+## Explotation:
+
+The extra apostrophe gives us an opportunity to exploit the SQL statement by appending a `DROP1 statement to the username as follows:
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/3d054917-8c07-4c8b-bea8-b73175c4fb73)
+
+From the perspective of the BD it would look as follows:
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/a3eac8a4-fc9c-4024-b145-77e7bb9812b5)
+
+## Login Bypass:
+
+By adding the following into the username field on a form we can bypass the login validation and login as an admin on a system:
+```
+admin' or '1'='1';#
+```
+
+From the DB perspective this is what is happening:
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/0055d329-174d-46f1-aee5-589e696c9f0c)
+
