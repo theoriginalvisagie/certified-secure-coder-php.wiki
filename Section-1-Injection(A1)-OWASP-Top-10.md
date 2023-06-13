@@ -102,5 +102,22 @@ In simple terms:
 Flow of information:
 ![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/5e8170ca-1481-442b-91c4-1b8f0ecc8b83)
 
+Having a basic login page where a user inputs their username and password, we can expect the code to look something as follows:
+```php
+$username = $_POST['username'];
+$password = $_POST['password'];
 
+$sql = "SELECT * FROM users WHERE username='$username' AND password='$password'";
 
+$result = mysql_query($sql) or die(mysql_error());
+
+if(mysql_num_rows($result) == 1){
+  echo "Success";
+}else{
+  echo "Fail";
+}
+```
+
+What happens if we enter a username with the apostrophe character:
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/43458c51-b9bd-41d8-895c-620ee9f581a2)
