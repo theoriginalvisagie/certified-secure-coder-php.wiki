@@ -148,3 +148,19 @@ From the DB perspective this is what is happening:
 
 ![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/0055d329-174d-46f1-aee5-589e696c9f0c)
 
+# Time Based SQL Injections:
+
+In certain instances the application won't make any difference in the page even if it is vulnerable to SQL injections, so the tester won't be able to determine whether the injection was successful or not. When this happens we can use what is called the Time Based SQL injection attacks.
+
+We determine if the injected query has succeeded by having the DB server pause for some time. If the query was successful then the response we get back from the server will be delayed.
+
+```mermaid
+graph TD;
+
+start-->a["url: example.com/info?id=1"]
+a-->b["Send request and note down the response time."]
+b-->c["Change ID value to 1-sleep(4)"]
+c-->d["Does the page load slower then normal?"]
+d-->|Yes| e["Might be vulnerable"]
+d--> |No| f["Try other techniques"]
+```
