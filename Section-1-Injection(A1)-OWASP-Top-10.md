@@ -275,3 +275,18 @@ Prepared statements are the most recommended defence against SQL injection.
 We separate the SQL logic and the Data:
 - **Prepare**: The DB server passes the given query and allocates space for the parameters.
 - **Binding** Once the statement is prepared we can pass the parameters. What ever is passed into the parameters is considered as data **ONLY** and prevents injections.
+
+ex:
+```php
+$sql = "UDPATE users SET username=? WHERE id=?";
+$stmt = $db->prepare($sql);
+
+$id = $_GET['id'];
+$name = $_GET['name'];
+$stmt->bindParam(1,$name);
+$stmt->bindParam(2,$id);
+```
+
+## Least Privilege:
+- Minimise the privilege assigned to every DB account.
+- Never give root access to DB accounts
