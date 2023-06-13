@@ -186,3 +186,5 @@ c-->|No| e["Change ID value to 1-IF(MID(version(,1,1)='4', BENCHMARK(10000000, E
 e-->f["Does the page load slower then normal?"]
 f-->|Yes| g["The DB version is 4.x"]
 ```
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/52ca3164-d246-4f03-b7f1-cf73b4d2fe00)
