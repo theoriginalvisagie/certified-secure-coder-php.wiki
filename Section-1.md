@@ -33,3 +33,15 @@ if($data){
 
 To test this SQL Injection we can follow the following flow chart:
 
+```mermaid
+graph TD;
+
+start-->markdown["url: example.com/info?id=33"]
+markdown-->markdown2["Change DI value to *33 and 1=1*"]
+markdown2-->c["Does the page load normally?"]
+c-->|Yes| d["Change ID value to 33 and 1=2"]
+c--> |No| e["Try Alternative Techniques"]
+d-->|Yes| f["Does the page load normally?"]
+f--> |Yes| g["Might be vulnerable"]
+f-->|No| h["Might not be vulnarable"]
+```
