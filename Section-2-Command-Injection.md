@@ -39,5 +39,17 @@ We need to make sure that we implement proper input validation.
 
 PHP also has 2 commands that we could use to sanitise all the inputs before passing it to a command/function:
 
-- `escapeshellarg()` : escapes internal quotes.
-- `escapeshellcmd()` : interrupt or override execution by escaping special characters.
+- `escapeshellarg()`: escapes internal quotes.
+- `escapeshellcmd()`: interrupt or override execution by escaping special characters.
+
+**NB**
+Consult the php docs to make sure that these commands are not deprecated in newer versions of PHP.
+
+## Prevention:
+
+There are loads of ways to protect agains these attacks. Below is just a simple way of sanitising an input using the `escapeshellcmd` function.
+
+```php
+$variable = $_POST['myVar'];
+$variable = escapeshellcmd($variable);
+```
