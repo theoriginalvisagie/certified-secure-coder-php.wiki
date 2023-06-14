@@ -28,3 +28,8 @@ XPath is a language that has been designed to operate on data described with XML
 Input validation and sanitisation should be implemented before the input data reaches the main program code. Disabling the resolution of custom entities in XML to local files and remote `HTTP` requests by using `libxml_disable_entity_loader(true)` 
 
 In addition to the existing input validation, implementing a more sophisticated approach that escapes/encodes characters that can be interpreted as XML is a better option.
+
+We can also use functions to filter out any unwanted characters from our inputs i.e. `str_replace()` or `preg_match()`.
+
+**NB**
+Consult the PHP docs to find the latest ways of escaping strings to avoid using deprecated functions.
