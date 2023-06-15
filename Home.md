@@ -31,6 +31,6 @@ The OWASP Top 10 is a standard awareness document for developers and web applica
 
 # NB:
 
-The categories has since been updated on the [QWASP](https://owasp.org/www-project-top-ten/) website. Please refer to it for the latest updates.
+The categories has since been updated on the [OWASP](https://owasp.org/www-project-top-ten/) website. Please refer to it for the latest updates.
 
 ![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/8b6529eb-7288-41e4-a165-6eca16a9f019)
