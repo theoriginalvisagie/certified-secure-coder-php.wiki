@@ -24,3 +24,21 @@ A session id should be as follows:
 - Sending credentials over unencrypted connections
 - Sessions or tokes are not properly destroyed at the time of logging out
 - Session ids being exposed in the url
+
+## Protection:
+
+Some basic things we can implement to protect our session are as follows:
+- Use long complex random session IDs
+- Protecting the transmission and storage of the session ID
+- Do not use a url query string for the ID
+- Transmit session vie HTTPS
+- Session ID should expire and/o time-out when the user is on idle or logged out
+- Regenerating a new session upon successful authentication or privilege level change 
+
+Things to think about:
+
+- **Forgotten Passwords**: If passwords are emailed to users, they should required to re-authenticate whenever they attempt to change their email address.
+- **Password Strength**: Passwords should be at least 7 characters containing letters, numbers, upper and lower case letters as well as special characters.
+- **Password Change Controls**: Require users to provide both old and new passwords.
+- **Man-in-the-middle**: These attacks are still possible with an SSL is users disable to ignore warnings about invalid SSL certificates.
+- ** Replay Attacks**: Transformations such as hashing on the client side provide little protection as the hashed version can be intercepted and retransmitted so that the actual plain text password is not needed.
