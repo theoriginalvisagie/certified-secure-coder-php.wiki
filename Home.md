@@ -20,7 +20,17 @@ The OWASP Top 10 is a standard awareness document for developers and web applica
 
 # Course Sections:
 - Section 1: [View]()
-- Section 1: [View]()
-- Section 1: [View]()
-- Section 1: [View]()
-- Section 1: [View]()
+- Section 2: [View]()
+- Section 3: [View]()
+- Section 4: [View]()
+- Section 5: [View]()
+- Section 6: [View]()
+- Section 7: [View]()
+- Section 8: [View]()
+- Section 9: [View]()
+
+# NB:
+
+The categories has since been updated on the [QWASP](https://owasp.org/www-project-top-ten/) website. Please refer to it for the latest updates.
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/8b6529eb-7288-41e4-a165-6eca16a9f019)
