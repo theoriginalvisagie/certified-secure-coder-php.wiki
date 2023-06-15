@@ -23,3 +23,21 @@ Here are some of the impacts that can occur from XSS injection:
 - Redirect users to a malicious page
 - DDOS attacks
 - Exploiting browser vulnerabilities
+
+## Reflected XSS:
+
+Reflected XSS is also known as *Non-persistant* XSS and it is more common than the stored XSS injection. 
+
+This occurs when user-provided data is immediately included(reflected) in the result page.
+
+![Screenshot 2023-06-15 at 17 12 09](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/30434321-c69f-4bcf-98c0-8543def441aa)
+
+
+## Example:
+
+![Screenshot 2023-06-15 at 17 13 00](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/b75742ea-373a-49b1-8699-412c7d18a82c)
+
+![Screenshot 2023-06-15 at 17 12 33](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/117cb1b2-52ea-44e0-9652-e04c2a86ef74)
+
+![Screenshot 2023-06-15 at 17 13 19](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/ec5fbaae-280f-4904-9c30-e0f03d696519)
+
