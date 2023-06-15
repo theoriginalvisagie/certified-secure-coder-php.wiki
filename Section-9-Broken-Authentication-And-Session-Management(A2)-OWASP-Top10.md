@@ -41,4 +41,6 @@ Things to think about:
 - **Password Strength**: Passwords should be at least 7 characters containing letters, numbers, upper and lower case letters as well as special characters.
 - **Password Change Controls**: Require users to provide both old and new passwords.
 - **Man-in-the-middle**: These attacks are still possible with an SSL is users disable to ignore warnings about invalid SSL certificates.
-- ** Replay Attacks**: Transformations such as hashing on the client side provide little protection as the hashed version can be intercepted and retransmitted so that the actual plain text password is not needed.
+- **Replay Attacks**: Transformations such as hashing on the client side provide little protection as the hashed version can be intercepted and retransmitted so that the actual plain text password is not needed.
+- **Password Storage**: Passwords should never be stored in plain text, they should always be hashed or encrypted.
+- ** Protecting Credentiasl In Transit**: The entire authentication session/transaction must be encrypted.
