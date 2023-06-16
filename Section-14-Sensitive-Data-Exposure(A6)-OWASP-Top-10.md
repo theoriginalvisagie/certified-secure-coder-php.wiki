@@ -18,3 +18,9 @@ Sensitive data exposure happens when data such as passwords, credit card details
 - Use a stable version of PHP
 - Use proper key management
 - Passwords need to be stored with proper encryption/hashing
+- Autocomplete is disabled on forms
+- Use strong ciphers
+
+# Real Word Attacks:
+
+<img width="875" alt="Screenshot 2023-06-16 at 17 10 04" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/9f95d251-fc4f-4f51-a8b9-58ba1d831ab2">
