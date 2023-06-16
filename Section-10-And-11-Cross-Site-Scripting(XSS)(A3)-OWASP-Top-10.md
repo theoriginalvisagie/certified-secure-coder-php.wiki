@@ -33,7 +33,7 @@ This occurs when user-provided data is immediately included(reflected) in the re
 ![Screenshot 2023-06-15 at 17 12 09](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/30434321-c69f-4bcf-98c0-8543def441aa)
 
 
-## Example:
+### Example:
 
 ![Screenshot 2023-06-15 at 17 13 00](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/b75742ea-373a-49b1-8699-412c7d18a82c)
 
@@ -41,7 +41,7 @@ This occurs when user-provided data is immediately included(reflected) in the re
 
 ![Screenshot 2023-06-15 at 17 13 19](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/ec5fbaae-280f-4904-9c30-e0f03d696519)
 
-## Exploitation:
+### Exploitation:
 
 This attack requires social engineering methods. In order for us to exploit the vulnerability we have to trick the users into checking a specially crafted link. This link will contain a XSS payload that will exploit the vulnerability:
 
@@ -52,3 +52,43 @@ http://example.com/search.php?keyword=<script>//malicious code;</script>
 <img width="860" alt="Screenshot 2023-06-16 at 09 33 36" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/81ffef84-bbbc-4bf0-861b-8318578e810b">
 
 <img width="875" alt="Screenshot 2023-06-16 at 09 34 10" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4c0ffec8-a35e-40dd-8cb4-260939a24746">
+
+## Stored XSS:
+
+Also known as *Persistent XSS* is a type of cross-site scripting in which the user-supplied data will be stored in the server. The script is injected by an attacker and it will be included on normal pages displayed to other users. The most common example of this is an online forum or a comment section in a web app.
+
+### Reflected vs Stored:
+
+- Stored is less common than Reflected
+- It is more dangerous type of cross-site scripting, because the payload remains on the page
+- The Stored method does not require social engineering
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 41 42" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/f4a046c4-de58-4775-ba12-fa7b7c931c28">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 41 54" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4d438991-cf19-42e9-8346-d3e175f3df3c">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 42 16" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/96a50e6d-25a1-4114-ad04-89aac5b4c54c">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 42 27" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/ee766b49-3092-47e1-ab61-24c509fbab09">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 42 56" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/d74b66bd-dfb3-49ba-91e0-f802ccbe59ab">
+
+### Testing:
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 43 32" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4d0e7464-7e15-4bf3-9558-189d65773fb5">
+
+### Exploitation:
+
+In stored XSS the victims don't need to click on any specially crafted link. They simply have to visit the webpage which loads the script injected by the attacker.
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 44 44" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4a5e277d-be79-42b3-b199-1b18136ca8eb">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 45 05" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/1b512c12-88bf-4da1-a4d9-8fdd73873c32">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 45 35" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/1b8737e3-fa6d-4c35-bfcd-0435e2c5f8c1">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 45 45" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/e976b686-c915-465c-b0ff-fed60f9c7c75">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 46 03" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/54c20ca5-be0f-4a33-9598-c8239f43aaa7">
+
+
