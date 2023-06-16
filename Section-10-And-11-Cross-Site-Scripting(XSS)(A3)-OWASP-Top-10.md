@@ -41,3 +41,14 @@ This occurs when user-provided data is immediately included(reflected) in the re
 
 ![Screenshot 2023-06-15 at 17 13 19](https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/ec5fbaae-280f-4904-9c30-e0f03d696519)
 
+## Exploitation:
+
+This attack requires social engineering methods. In order for us to exploit the vulnerability we have to trick the users into checking a specially crafted link. This link will contain a XSS payload that will exploit the vulnerability:
+
+```
+http://example.com/search.php?keyword=<script>//malicious code;</script>
+```
+
+<img width="860" alt="Screenshot 2023-06-16 at 09 33 36" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/81ffef84-bbbc-4bf0-861b-8318578e810b">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 34 10" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/4c0ffec8-a35e-40dd-8cb4-260939a24746">
