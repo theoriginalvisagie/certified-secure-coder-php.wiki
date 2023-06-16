@@ -91,4 +91,15 @@ In stored XSS the victims don't need to click on any specially crafted link. The
 
 <img width="875" alt="Screenshot 2023-06-16 at 09 46 03" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/54c20ca5-be0f-4a33-9598-c8239f43aaa7">
 
+# Prevention Of Cross-Site Scripting Attacks:
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 47 50" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/3ea4b222-07d7-4b04-a325-57b8315cfee0">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 48 16" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/10c2abdd-f8ad-4110-9d56-fb7ec8741872">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 48 48" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/2f7962c8-3f27-4eaa-a406-25214b3f5baa">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 49 08" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/2712f967-25c3-41ba-8d90-4fa1172d3f78">
+
+<img width="875" alt="Screenshot 2023-06-16 at 09 49 44" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/1aa53a51-4e06-4aef-a40e-dbe2448faa4a">
 
