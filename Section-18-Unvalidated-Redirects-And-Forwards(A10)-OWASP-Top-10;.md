@@ -31,3 +31,16 @@ This vulnerability happens when a web app takes the user and redirects them to t
 # Real World:
 
 <img width="875" alt="Screenshot 2023-06-17 at 20 58 53" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/71b686b9-d644-475f-a34c-1b9359403e92">
+
+# Defence:
+
+- Inputs should be mapped to a set of fixed input values, rather than the actual url.
+- The web app has to translate these values into the target url.
+- Ex: **1** = `zexample.com` and **2** = `bing.com`
+- Show a warning that the user is about to leave the site
+- Try and avoid redirects and forwards
+- Ensure that the supplied value is valid
+
+<img width="875" alt="Screenshot 2023-06-17 at 21 01 29" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/8dfff1f9-a61d-4f22-bd2a-0e768f4b1814">
+
+<img width="875" alt="Screenshot 2023-06-17 at 21 01 50" src="https://github.com/theoriginalvisagie/certified-secure-coder-php/assets/67701001/b61fc120-694f-42e5-a10c-f0e1bf8a235d">
