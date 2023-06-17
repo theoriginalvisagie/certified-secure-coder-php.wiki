@@ -1,4 +1,4 @@
-# [Home]()
+# [Home](https://github.com/theoriginalvisagie/certified-secure-coder-php/wiki)
 
 # Injection:
 
